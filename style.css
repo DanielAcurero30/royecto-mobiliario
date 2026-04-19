@@ -1,0 +1,39 @@
+/* Estilos generales */
+body {
+    background-color: #1e1e1e; /* rojo */
+    color: #ffffff;           /* Texto blanco */
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+/* Estilo para el cuadro contenedor */
+.contenedor {
+    background-color: #2d2d2d;
+    padding: 30px;
+    border-radius: 10px;
+    border: 2px solid #4caf50; /* Borde verde */
+    max-width: 400px;
+    text-align: center;
+}
+
+/* Estilo para el título */
+h1 {
+    color: #4caf50;
+}
+
+/* Estilo para el botón */
+button {
+    background-color: #4caf50;
+    color: white;
+    border: red;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #45a049; /* Cambia de color al pasar el mouse */
+}
